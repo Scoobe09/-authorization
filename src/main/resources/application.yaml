@@ -1,0 +1,39 @@
+spring:
+  application:
+    name: auth-service
+  datasource:
+    url: jdbc:postgresql://localhost:5432/auth_service
+    username: postgres
+    password: 1234
+  jpa:
+    hibernate:
+      ddl-auto: update
+  mail:
+    host: smtp.yandex.ru
+    port: 587
+    username: peredereev-in@yandex.ru
+    password: znagrkldpfnhgvlw
+    properties:
+      mail:
+        smtp:
+          auth: true
+          connectiontimeout: 5000
+          timeout: 5000
+          writetimeout: 5000
+          ssl:
+            trust: smtp.yandex.ru
+          starttls:
+            enable: true
+
+jwt:
+  secret: LemwodjSSNLVm+41hwNXuzZHjFOfB/FkKaXanvISG6E=
+
+server:
+  port: 8081
+  servlet:
+    context-path: /api/v1
+
+logging:
+  level:
+    org.springframework.security: DEBUG
+    com.sun.mail.smtp: DEBUG
